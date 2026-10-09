@@ -1,0 +1,59 @@
+# Virtual environment
+
+.venv/
+venv/
+env/
+
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+
+.env
+.env.*
+!.env.example
+
+# macOS
+
+.DS_Store
+
+# VS Code workspace settings
+
+.vscode/
+
+# Model checkpoints and large model files
+
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Logs and temporary files
+
+*.log
+tmp/
+temp/
+
+# Generated experiment outputs (uncomment if you don't want to track them)
+
+# results/
+
+# Dataset files (keep raw/large datasets out of Git)
+
+# data/*.csv
+
+# Python packaging
+
+build/
+dist/
+*.egg-info/
