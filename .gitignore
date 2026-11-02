@@ -57,3 +57,6 @@ temp/
 build/
 dist/
 *.egg-info/
+
+data/cross_script_triplets_final.csv
+data/cross_script_triplets_working_backup.csv
