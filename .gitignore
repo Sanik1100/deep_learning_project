@@ -1,35 +1,28 @@
 # Virtual environment
-
 .venv/
 venv/
 env/
 
 # Python cache
-
-**pycache**/
+__pycache__/
 *.py[cod]
 *$py.class
 
-# Jupyter Notebook
-
+# Jupyter
 .ipynb_checkpoints/
 
-# Environment variables and secrets
-
+# Environment variables
 .env
 .env.*
 !.env.example
 
 # macOS
-
 .DS_Store
 
-# VS Code workspace settings
-
+# VS Code
 .vscode/
 
-# Model checkpoints and large model files
-
+# Model checkpoints
 checkpoints/
 models/
 *.pt
@@ -37,26 +30,26 @@ models/
 *.ckpt
 *.safetensors
 *.onnx
+*.pkl
+*.joblib
+
+# Generated experiment results
+results/metrics/
+results/predictions/
+results/confusion_matrices/
 
 # Logs and temporary files
-
 *.log
 tmp/
 temp/
 
-# Generated experiment outputs (uncomment if you don't want to track them)
-
-# results/
-
-# Dataset files (keep raw/large datasets out of Git)
-
-# data/*.csv
+# Generated datasets
+# data/processed/
+# data/splits/
+data/cross_script_triplets_final.csv
+data/cross_script_triplets_working_backup.csv
 
 # Python packaging
-
 build/
 dist/
 *.egg-info/
-
-data/cross_script_triplets_final.csv
-data/cross_script_triplets_working_backup.csv
