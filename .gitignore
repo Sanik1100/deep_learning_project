@@ -53,3 +53,24 @@ data/cross_script_triplets_working_backup.csv
 build/
 dist/
 *.egg-info/
+
+# Generated intermediate datasets
+data/processed/
+data/splits/
+
+# Draft triplets
+data/controlled/drafts/
+
+# Model outputs
+models/
+checkpoints/
+
+# Results that can be regenerated
+results/predictions/
+results/confusion_matrices/
+results/metrics/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
